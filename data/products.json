@@ -1,0 +1,23 @@
+[
+  {
+    "productId": "FF001",
+    "name": "Tomatoes (1kg)",
+    "category": "Vegetables",
+    "stock": 50,
+    "price": 120
+  },
+  {
+    "productId": "FF002",
+    "name": "Chicken Breast (1kg)",
+    "category": "Meat",
+    "stock": 20,
+    "price": 280
+  },
+  {
+    "productId": "FF003",
+    "name": "Olive Oil (1L)",
+    "category": "Condiments",
+    "stock": 15,
+    "price": 350
+  }
+]
